@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="format-detection" content="telephone=no">
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            :root {
+                --bg1: #F44336;
+                --bg2: #3F51B5;
+                --bg3: #E91E63;
+                --bg4: #2196F3;
+                --bg5: #FF5722;
+            }
+            body {margin: 0; height: 100vh;}
+            section {
+                min-height: 500px;
+            }
+            .box {
+                height: 500px;
+                width: 350px;
+                margin: 15% auto 10%;
+                overflow: auto;
+            }
+            section > div.sticky {
+                font-family: arial;
+                position: sticky;
+                color: white;
+                top: 0;
+                left: 0;
+                right: 0;
+                padding: 10px;
+                background-color: #2b2929;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.3)
+            }
+            section:nth-child(1) > .sticky { background-color: var(--bg1);}
+            section:nth-child(2) > .sticky { background-color: var(--bg2) }
+            section:nth-child(3) > .sticky { background-color: var(--bg3) }
+            section:nth-child(4) > .sticky { background-color: var(--bg4) }
+            section:nth-child(5) > .sticky { background-color: var(--bg5) }
+        </style>
+    </head>
+    <body>
+        <section>
+            <div class="sticky"> I am STICKY to Parent section</div>
+            <div class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ipsa, ea temporibus dolores consequatur corrupti dignissimos laborum rem sint praesentium quod iste repudiandae! Quos nobis distinctio dicta cumque eos repellat!</div>
+        </section>
+        <section>
+            <div class="sticky"> I am STICKY to Parent section</div>
+            <div class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ipsa, ea temporibus dolores consequatur corrupti dignissimos laborum rem sint praesentium quod iste repudiandae! Quos nobis distinctio dicta cumque eos repellat!</div>
+        </section>
+        <section>
+            <div class="sticky"> I am STICKY to Parent section</div>
+            <div class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ipsa, ea temporibus dolores consequatur corrupti dignissimos laborum rem sint praesentium quod iste repudiandae! Quos nobis distinctio dicta cumque eos repellat!</div>
+        </section>
+        <section>
+            <div class="sticky"> I am STICKY to Parent section</div>
+            <div class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ipsa, ea temporibus dolores consequatur corrupti dignissimos laborum rem sint praesentium quod iste repudiandae! Quos nobis distinctio dicta cumque eos repellat!</div>
+        </section>
+        <section>
+            <div class="sticky"> I am STICKY to Parent section</div>
+            <div class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus ipsa, ea temporibus dolores consequatur corrupti dignissimos laborum rem sint praesentium quod iste repudiandae! Quos nobis distinctio dicta cumque eos repellat!</div>
+        </section>
+        <section>
+    </body>
+</html>
